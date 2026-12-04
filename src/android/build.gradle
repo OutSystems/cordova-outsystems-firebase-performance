@@ -13,7 +13,10 @@ buildscript {
 
 dependencies {
     implementation platform('com.google.firebase:firebase-bom:33.2.0')
-    implementation("com.google.firebase:firebase-perf")
+    // Pinned above the BoM: 22.0.6 fixes missing _app_start traces on API 34+ (RMET-4209).
+    // Do not raise the BoM to 34.x: it drops the Firebase -ktx modules and brings
+    // play-services-measurement-api 23.2.0 (Kotlin metadata 2.2), which MABS 12 (Kotlin 1.9) cannot read.
+    implementation("com.google.firebase:firebase-perf:22.0.6")
 }
 
 cdvPluginPostBuildExtras.add {
