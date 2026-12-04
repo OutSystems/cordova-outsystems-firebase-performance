@@ -6,6 +6,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 The changes documented here do not include those from the original repository.
 
+## 2.3.3
+
+### Fixes
+
+- fix(android): bump `firebase-perf` to 22.0.6 to restore `_app_start` traces on API 34+ (#41) (https://outsystemsrd.atlassian.net/browse/RMET-4209).
+
 ## 2.3.2
 
 ### Fixes
